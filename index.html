@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="icon" href="icono.svg">
+<title>Matías Ehcosor</title>
+<meta name="description" content="Portfolio de Matías Ehcosor, editor de video y creador audiovisual con inteligencia artificial: videos para clientes y propios, miniaturas, herramientas, trayectoria y contacto.">
+<meta property="og:title" content="Matías Ehcosor · Editor de video y creador audiovisual con IA">
+<meta property="og:description" content="Montaje, motion graphics, color, sonido y flujos de IA generativa para YouTube, redes y publicidad.">
+<meta property="og:image" content="https://by-matuza.github.io/matias-ehcosor/img/tapa.jpg">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;800&family=Sora:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#101a3c;--soft:#36426a;--blue:#2447e8;--coral:#d92f55;--line:#101a3c1f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,50px)}h3{font-size:18px;line-height:1.25}
+p{margin:0}a{color:inherit}img,video{display:block;max-width:100%}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+section{padding-block:clamp(56px,8vw,112px)}
+h2 .p{display:inline-block;white-space:nowrap}h2 .l{display:inline-block}
+.pista{display:flex;gap:5px;position:relative;width:min(330px,80%);height:12px;margin-top:16px}
+.pista i{border-radius:4px;transform-origin:left}.pista i:nth-child(1){flex:3;background:#ff5f72}.pista i:nth-child(2){flex:2;background:#ffb800}.pista i:nth-child(3){flex:4;background:#7a35d8}.pista i:nth-child(4){flex:2;background:#2447e8}
+.pista i{transition:filter .35s,box-shadow .35s,scale .35s}.pista i:nth-child(1){--k:#ff5f72}.pista i:nth-child(2){--k:#ffb800}.pista i:nth-child(3){--k:#9a4dff}.pista i:nth-child(4){--k:#3f68ff}.pista i.luz{filter:brightness(1.3) saturate(1.25);box-shadow:0 0 0 2px #ffffffb3,0 0 14px 3px var(--k),0 0 30px 6px var(--k);scale:1 1.35}
+.pista b{z-index:1;position:absolute;top:-6px;bottom:-6px;left:100%;width:4px;border-radius:3px;background:var(--ink);box-shadow:0 0 0 2px #fff}
+.va .l{animation:salta .7s cubic-bezier(.2,1.5,.4,1) both;animation-delay:calc(var(--n)*32ms)}
+.va+.pista i{animation:crece .45s cubic-bezier(.2,.9,.3,1) both;animation-delay:calc(.25s + var(--n)*.16s)}
+.va+.pista b{animation:pasa 4s .3s cubic-bezier(.4,0,.3,1) infinite alternate both}
+@keyframes salta{0%{transform:translateY(.9em) rotate(14deg) scale(.7);color:var(--c)}60%{color:var(--c)}}
+@keyframes crece{0%{transform:scaleX(0)}}@keyframes pasa{0%{left:0}100%{left:100%}}
+.ias{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 40px;margin-top:36px}
+.rueda{text-align:center}.disco{--r:41%;position:relative;width:min(100%,430px);aspect-ratio:1;margin:auto;border-radius:50%;background:radial-gradient(circle,#fff 0 37%,#fff0 37.4%),var(--f)}
+.disco:before{content:"";position:absolute;inset:9%;border:2px dashed #ffffffd9;border-radius:50%}
+.orb{position:absolute;inset:0;transform:rotate(var(--g));transition:transform .8s cubic-bezier(.3,.9,.3,1)}
+.orb button{position:absolute;left:50%;top:50%;width:15.5%;aspect-ratio:1;margin:-7.75%;padding:0;border:0;border-radius:50%;background:#fff;box-shadow:0 5px 14px #101a3c33;cursor:pointer;display:grid;place-items:center;transform:rotate(var(--p)) translateY(-264%) rotate(calc(-1*var(--p) - var(--g))) scale(var(--z,1));transition:transform .8s cubic-bezier(.3,.9,.3,1)}
+.orb button[aria-pressed=true]{--z:1.28;outline:3px solid var(--ink)}
+.orb img,.orb b{width:56%;height:56%;object-fit:contain}.orb b,.eje b{display:grid;place-items:center;font:700 22px/1 Sora;color:#7a35d8}
+.eje{position:absolute;inset:25%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;pointer-events:none}
+.eje img,.eje b{width:38%;height:38%;object-fit:contain}.eje b{font-size:52px}.eje strong{font:700 clamp(16px,1.7vw,21px)/1.15 Sora}
+.rol,.tec,.rueda p{text-wrap:balance}.eje small{text-wrap:balance;margin-top:-5px;font-size:15px;line-height:1.25;color:var(--soft);max-width:9em}.eje.va2>*{animation:entra .5s cubic-bezier(.2,1.4,.4,1) both}@keyframes entra{0%{transform:scale(.55);opacity:.2}}
+.rueda h3{margin-top:22px;font-size:22px}.rueda p{color:var(--soft);font-size:15px;margin:6px auto 0;max-width:44ch}
+.sub{font-size:clamp(26px,3vw,36px)}.caja{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(20px,5vw,70px);align-items:center;margin-top:72px;padding:20px clamp(20px,4vw,52px);border-radius:26px;background:linear-gradient(120deg,#d5f3ff,#e6dcff 55%,#ffe1ea)}.caja img{width:100%;height:auto;animation:flota 5s ease-in-out infinite}@keyframes flota{50%{transform:translateY(-10px)}}
+.lead{color:var(--soft);max-width:62ch;margin-top:16px;font-size:17px}
+nav{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:26px;min-height:60px}
+.mus{display:inline-flex;align-items:center;gap:3px;height:40px;padding:0 14px;border:1px solid var(--line);border-radius:20px;background:#fff;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;flex:none}
+.mus span{margin-left:6px}.mus i{width:3px;height:16px;border-radius:2px;background:#ff5a72;transform:scaleY(.3)}.mus i:nth-child(2){background:#ffb300}.mus i:nth-child(3){background:#7a35d8}.mus i:nth-child(4){background:#19b8ea}
+.mus[aria-pressed=true]{border-color:#7a35d8;background:#f5efff}.mus[aria-pressed=true] i{animation:mus .9s ease-in-out infinite alternate}.mus i:nth-child(2){animation-delay:-.5s!important}.mus i:nth-child(3){animation-delay:-.2s!important}.mus i:nth-child(4){animation-delay:-.7s!important}
+@keyframes mus{to{transform:scaleY(1)}}
+nav b{white-space:nowrap;font-family:Sora;margin-right:auto}nav a{text-decoration:none;color:var(--soft);padding:12px 0}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;background:var(--ink);color:#fff}
+.btn.b{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.wa{gap:10px;background:#0b7a43}.btn.wa img{width:24px;height:24px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+#inicio{position:relative;padding:0;overflow:hidden}
+#inicio>.tv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center}
+#inicio .in{position:relative;min-height:min(76vh,720px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:56px}
+#inicio:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#fff 0,#fffffff0 calc(50% - 330px),#ffffffb3 calc(50% - 170px),#fff0 calc(50% + 40px))}
+#inicio .in{z-index:2}
+h1{position:relative;font:800 clamp(44px,4.6vw,76px)/1.02 Montserrat,Inter,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+h1 span{display:block;font-weight:600;font-size:.62em;letter-spacing:.09em;color:var(--blue);margin-bottom:.12em}
+.rol{position:relative;font-weight:600;font-size:clamp(18px,1.8vw,22px);max-width:17.5em;margin:20px 0 0;line-height:1.4}.tec{color:var(--soft);max-width:22em;margin:10px 0 28px;font-size:17px;line-height:1.5}
+.row{position:relative;display:flex;flex-wrap:wrap;gap:12px}
+.nums{padding-block:36px 0}
+.nums .in{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.nums b{display:block;font:700 clamp(30px,4vw,46px)/1.1 Sora;color:var(--blue)}.nums span{color:var(--soft)}.nums div div:nth-child(2) b{color:var(--coral)}.nums div div:nth-child(3) b{color:#7a35d8}
+#sobre .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,88px);align-items:center}
+.foto{border-radius:24px;overflow:hidden;box-shadow:0 4px 12px #101a3c33,0 22px 50px #101a3c59}
+.foto img{display:block;width:100%;height:auto}
+.rubros{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}.rubros li,.rubros li:last-child{border:0;padding:7px 14px;border-radius:9px;font-weight:600;font-size:15px;background:#dff4ff}.rubros li:nth-child(2){background:#ffe0e3}.rubros li:nth-child(3){background:#ffefb8}.rubros li:nth-child(4){background:#e7deff}.rubros li:nth-child(5){background:#d8f6dc}
+#sobre p+p{margin-top:14px}#sobre p{color:var(--soft);font-size:17px;max-width:62ch}#sobre .pista{margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:40px}
+figure{isolation:isolate}
+figure,.ipw{container-type:inline-size}
+.tel,.ipad{position:relative;border:solid #0000;background:linear-gradient(#030408,#030408) padding-box,linear-gradient(115deg,#fbfcfe,#9aa1af 20%,#e8ebf0 45%,#7f8695 72%,#f3f5f8) border-box}
+.tel{border-width:1.8cqw;border-radius:18.5cqw;padding:2.6cqw;box-shadow:0 0 0 1px #565d6d,inset 0 0 0 .5cqw #23262e,0 22px 40px #101a3c47}
+.tel:after{content:"";position:absolute;z-index:-1;inset:0 -4cqw;--m:linear-gradient(#aeb4c0,#6f7686);background:var(--m) 0 16%/3cqw 4.5%,var(--m) 0 25%/3cqw 8.5%,var(--m) 0 36%/3cqw 8.5%,var(--m) 100% 30%/3cqw 14%;background-repeat:no-repeat}
+.scr{position:relative;overflow:hidden;background:#000}.tel .scr{border-radius:14cqw}.ipad .scr{border-radius:1.8cqw}
+.pan{position:relative}.pan video{visibility:hidden}.pan.on video{visibility:visible}.cov{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.on .cov{display:none}.pb{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer}.pb i{position:absolute;left:5cqw;bottom:5cqw;width:21cqw;aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 4px 16px #0009;transition:transform .25s}.pb i:after{content:"";position:absolute;left:39%;top:30%;width:32%;height:40%;background:#2447e8;clip-path:polygon(0 0,100% 50%,0 100%)}.pb:hover i{transform:scale(1.12)}.pb:focus-visible{outline:3px solid #2447e8;outline-offset:-3px}.ipad .pb i{left:2.4cqw;bottom:2.4cqw;width:max(9cqw,44px)}.on .pb{display:none}
+.sta{position:relative;display:flex;align-items:center;justify-content:space-between;color:#fff;font:600 5.6cqw/1 Inter,sans-serif}.tel .sta{height:16cqw;padding:1cqw 7.5cqw 0 10cqw}.tel .sta:before{content:"";position:absolute;left:50%;top:3.6cqw;width:29cqw;height:8.6cqw;margin-left:-14.5cqw;border-radius:5cqw;background:radial-gradient(circle at 86% 50%,#3a58ad 0 .8cqw,#131a33 1cqw 1.9cqw,#0000 2.1cqw),#16181f}
+.sta svg{height:4cqw;width:auto;display:block}.casa{display:grid;place-items:center;height:10cqw}.casa:before{content:"";width:36cqw;height:1.4cqw;border-radius:1cqw;background:#fff}
+.ipad{border-width:.6cqw;border-radius:4.6cqw;padding:3.2cqw;box-shadow:0 0 0 1px #565d6d,0 22px 44px #101a3c4d}
+.ipad:before{content:"";position:absolute;left:50%;top:1.1cqw;width:1cqw;height:1cqw;margin-left:-.5cqw;border-radius:50%;background:radial-gradient(circle,#4567c4 0 25%,#141b33 40%)}
+.ipad:after{content:"";position:absolute;z-index:-1;left:7%;top:-1.3cqw;width:13%;height:1cqw;border-radius:1cqw 1cqw 0 0;background:#8d94a3;box-shadow:16cqw 0 #8d94a3}.ipw{isolation:isolate}
+.ipad .sta{height:5.4cqw;padding:0 2.4cqw;font-size:2cqw}.ipad .sta svg{height:1.6cqw}.ipad .casa{height:5.4cqw}.ipad .casa:before{width:24cqw;height:.55cqw}
+video{width:100%;background:#000}.tel video{aspect-ratio:9/16;object-fit:cover}
+figure{margin:0}figcaption{padding:14px 4px 0}figcaption p{color:var(--soft);font-size:15px;line-height:1.45;margin-top:5px}
+.ancho{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(20px,4vw,48px);align-items:center;margin-top:48px}
+.ancho video{aspect-ratio:16/9}.ancho h3{font-size:24px}
+#clientes{background:linear-gradient(135deg,#63d3fb,#a5eaf0 60%,#c8f5cf)}#propios{background:linear-gradient(135deg,#ffe066,#ffc48a 55%,#ffa9b4)}
+#presenta{padding-bottom:0}#miniaturas{padding-top:0}.flujo{width:100%;height:auto;border-radius:24px}.flujo{display:block;aspect-ratio:16/9;object-fit:cover;box-shadow:0 22px 50px #101a3c40}.flu{position:relative}
+.frase b{position:absolute;right:3.5%;bottom:6%;white-space:nowrap;padding:.5em .8em .55em;border-radius:18px;background:#ffffffeb;box-shadow:0 14px 34px #101a3c40;font:700 clamp(20px,2.7vw,34px)/1.2 Sora;color:var(--ink);visibility:hidden}
+.frase b:nth-child(4){right:auto;left:3.5%}
+.frase b:after{content:"";position:absolute;left:.8em;right:.8em;bottom:0;height:5px;border-radius:9px;background:linear-gradient(90deg,#ff5d73,#ffb400,#7a35d8,#19b8ea);transform-origin:0 50%}
+.frase b.on{visibility:visible;animation:placa .55s cubic-bezier(.16,1,.3,1) both}.frase b.on:after{animation:llena 2.9s linear both}
+@keyframes placa{0%{opacity:0;transform:perspective(700px) translateY(50px) rotateX(-55deg) scale(.8);filter:blur(8px)}100%{opacity:1;transform:perspective(700px);filter:none}}@keyframes llena{0%{transform:scaleX(0)}}
+.frase span{display:inline-block}.frase .u{color:#4a22c4;background:linear-gradient(90deg,#2447e8,#8a1fc9,#c81e52,#2447e8) 0/300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.frase .on span{animation:sube .5s calc(.12s + var(--n)*.08s) cubic-bezier(.2,1.5,.4,1) both}.frase .on .u{animation:sube .5s calc(.12s + var(--n)*.08s) cubic-bezier(.2,1.5,.4,1) both,corre 5s linear infinite}@keyframes sube{0%{opacity:0;transform:translateY(.8em) scale(.8)}}@keyframes corre{to{background-position:300% 0}}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:36px}.tres p{color:var(--soft);margin-top:8px}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}.minis img{width:100%;border-radius:12px;aspect-ratio:16/9;object-fit:cover}
+#oficio{background:linear-gradient(135deg,#d9ccff,#bfdcff)}
+.esc{perspective:1300px;margin-top:40px;padding-bottom:26px}
+.linea{position:relative;border-radius:20px;background:linear-gradient(160deg,#1a2660,#0b1233 55%,#1b1147);color:#fff;padding-bottom:20px;transform-style:preserve-3d;transform:rotateX(var(--rx,9deg)) rotateY(var(--ry,-7deg));box-shadow:0 1px 0 #ffffff59 inset,0 50px 70px -24px #101a3c99,0 0 60px #7a35d84d;will-change:transform}
+.linea:before{content:"";position:absolute;inset:-2px;border-radius:22px;padding:2px;background:conic-gradient(from var(--gi),#38d6ff,#8b5cff 22%,#ff5f9e 40%,#ffd84a 55%,#8b5cff 75%,#38d6ff);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:giro 7s linear infinite;pointer-events:none}
+@property --gi{syntax:"<angle>";inherits:false;initial-value:0deg}@keyframes giro{to{--gi:360deg}}
+.barra{display:flex;align-items:center;gap:14px;padding:22px 34px 10px;transform:translateZ(20px)}.barra button{flex:none;min-width:112px;min-height:44px;border:0;border-radius:11px;background:linear-gradient(120deg,#5ae4ff,#a88bff);color:#0b1233;font:700 15px Inter,sans-serif;cursor:pointer;box-shadow:0 0 22px #6bb8ff80}.barra span{font-weight:600;text-shadow:0 0 16px #8bd8ff}
+.pistas{position:relative;margin:0 18px;touch-action:pan-y;cursor:ew-resize;transform-style:preserve-3d}
+.regla{position:relative;height:38px;border-bottom:1px solid #8fb4ff59;background:repeating-linear-gradient(90deg,#9fc0ff80 0 1px,#0000 1px 2.5%) bottom/100% 8px no-repeat;transform:translateZ(12px)}.regla span{position:absolute;top:5px;font-size:14px;color:#dbe3ff}.regla span:last-child{right:0}
+.via{position:relative;height:50px;margin-top:10px;border-radius:9px;background:repeating-linear-gradient(90deg,#ffffff0d 0 1px,#0000 1px 5%),#ffffff0f;box-shadow:inset 0 2px 8px #0006;transform-style:preserve-3d}
+.clip{position:absolute;top:0;bottom:0;border:0;border-radius:9px;padding:0 24px 0 12px;text-align:left;color:var(--ink);font:700 15px/1.15 Inter,sans-serif;cursor:pointer;overflow:hidden;background:linear-gradient(180deg,#ffffff8c,#fff0 45%),var(--k);transform:translateZ(8px);box-shadow:0 5px 0 color-mix(in srgb,var(--k),#0b1233 55%),0 12px 16px #0007;transition:transform .55s cubic-bezier(.2,1.5,.4,1),box-shadow .4s,filter .4s;filter:saturate(.8) brightness(.86)}
+.clip:before{content:"";position:absolute;inset:auto 0 0;height:16px;opacity:.32;background:repeating-linear-gradient(90deg,#0b1233 0 2px,#0000 2px 5px);-webkit-mask:radial-gradient(9px 15px at 9px 100%,#000 98%,#0000) 0 0/18px 100%;mask:radial-gradient(9px 15px at 9px 100%,#000 98%,#0000) 0 0/18px 100%}
+.clip:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#fff0 42%,#fffc 50%,#fff0 58%) 160% 0/260% 100% no-repeat}
+.clip.on{transform:translateZ(38px);filter:none;box-shadow:0 7px 0 color-mix(in srgb,var(--k),#0b1233 50%),0 0 0 2px #fff,0 0 28px var(--k),0 26px 26px #0008}.clip.on:after{animation:barre 2.6s ease-in-out infinite}@keyframes barre{0%{background-position:160% 0}60%,100%{background-position:-60% 0}}
+.cab{position:absolute;z-index:3;top:4px;bottom:-10px;left:0;width:3px;margin-left:-1px;border-radius:3px;background:#fff;box-shadow:0 0 8px #ff5f9e,0 0 20px #ff5f9e,0 0 42px #b04bff;pointer-events:none;transform:translateZ(56px)}.cab:before{content:"";position:absolute;left:-9px;top:-2px;width:21px;height:18px;background:linear-gradient(#fff,#ff5f9e);clip-path:polygon(0 0,100% 0,100% 50%,50% 100%,0 50%)}
+.cab:after{content:"";position:absolute;left:-90px;top:-1px;width:183px;height:16px;background:radial-gradient(closest-side,#ffffffd9,#7fdcff73 25%,#7a5cff33 55%,#0000);animation:late 1.8s ease-in-out infinite}@keyframes late{50%{opacity:.45;transform:scaleX(.65)}}
+.chis{position:absolute;inset:-50px -30px -40px;width:calc(100% + 60px);height:calc(100% + 90px);pointer-events:none;transform:translateZ(60px)}
+.puestos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}.puestos article{padding:26px;border-radius:18px;background:#ffffffb8;border:3px solid #fff0;transition:background .3s,border-color .3s}.puestos article.on{background:#fff;border-color:var(--c)}
+.estu{display:flex;gap:20px;align-items:center;margin-top:20px;padding:22px 28px;border-radius:20px;background:#fff}.estu svg{flex:0 0 60px;height:60px}.estu span{color:#2a3a9e;font-size:15px;font-weight:600}.estu h3{font-size:21px}.estu p{color:var(--soft);margin-top:4px}
+.puestos span{color:#2a3a9e;font-size:15px;font-weight:600}.puestos h3{font-size:21px;margin-top:4px}.puestos ul{margin:14px 0 0;padding-left:20px;color:var(--soft)}.puestos li,.puestos li:last-child{border:0;padding:0 0 7px}.puestos li::marker{color:var(--c)}
+.taller{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:34px;padding:clamp(20px,3vw,40px);border-radius:26px;background:linear-gradient(#2447e814 1px,#0000 1px) 0 0/28px 28px,linear-gradient(90deg,#2447e814 1px,#0000 1px) 0 0/28px 28px,linear-gradient(130deg,#fff,#eefbff 60%,#fff0f4)}
+.fig{position:relative;width:100%;max-width:480px;aspect-ratio:1;margin:auto}.fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig .cola{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.prog{display:grid;place-items:center;border-radius:24%;font:700 26px/1 Inter,sans-serif;letter-spacing:-.04em;overflow:hidden}.prog img{width:100%;height:100%;object-fit:contain}
+.nodo{position:absolute;width:17%;aspect-ratio:1;margin:-8.5%;padding:0;border:0;cursor:pointer;box-shadow:0 8px 20px #101a3c33;transition:transform .45s cubic-bezier(.2,1.6,.4,1),box-shadow .45s}.nodo[aria-pressed=true]{transform:scale(1.16);box-shadow:0 0 0 3px #fff,0 0 0 6px var(--g),0 0 34px var(--g)}
+.yo{position:absolute;z-index:2;left:0;top:0;width:13%;aspect-ratio:1;border-radius:50%;pointer-events:none;will-change:transform;backface-visibility:hidden}.yo:before{content:"";position:absolute;inset:-48%;border-radius:50%;background:radial-gradient(circle,#38d6ffd9 25%,#8b5cff80 45%,#ff5f9e33 60%,#fff0 70%)}.yo img{position:relative;width:100%;height:100%;border-radius:50%;border:3px solid #fff;background:linear-gradient(140deg,#6fd8ff,#ffb6c4);box-shadow:0 0 14px #38d6ff,0 0 28px #8b5cff}
+.cen{position:absolute;z-index:3;inset:36% 36% 30%;display:grid;place-content:center;text-align:center;font:700 clamp(17px,1.9vw,24px)/1.15 Sora}.cen small{font:500 15px/1.3 Inter,sans-serif;color:var(--soft);margin-top:6px}
+.progs{margin:0;padding:0;list-style:none}.progs li,.progs li:last-child{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;margin:0;padding:12px 14px;border:0;border-radius:14px;cursor:pointer;transition:background .3s}.progs li.on{background:#fff;box-shadow:0 6px 20px #101a3c1f}.progs .prog{width:44px;height:44px;font-size:18px;color:inherit}.progs p{margin:1px 0 0;font-size:15px;line-height:1.4}
+.edi{margin-top:clamp(56px,7vw,90px)}.edi dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 36px}
+dl,ol{margin:28px 0 0;padding:0;list-style:none}
+dt{font-weight:600}dd{margin:2px 0 18px;color:var(--soft)}
+li{border-left:2px solid var(--blue);padding:0 0 26px 20px}li:last-child{padding-bottom:0}li span{color:var(--blue);font-size:15px}li p{color:var(--soft);margin-top:4px}
+#contacto{background:linear-gradient(135deg,#ff9fa6,#ffc27a 50%,#ffe066)}
+#contacto p{font-size:18px;margin:16px 0 30px;max-width:52ch}
+.datos{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:24px;margin-top:44px}.datos span{display:block;color:var(--soft);font-size:15px}.ico{display:inline-flex;align-items:center;gap:9px}.ico i{display:grid;place-items:center;width:32px;height:32px;border-radius:9px}.ico img{width:20px}.datos>div>a{min-height:32px;display:inline-flex;align-items:center}.datos a{font-weight:600;overflow-wrap:anywhere}
+
+@media(min-width:1400px){#inicio{background:linear-gradient(90deg,#4fbffe 20%,#7fe6ef 50%,#ffb9b4 82%)}
+#inicio .in{min-height:660px}
+#inicio>.tv{inset:0 auto 0 auto;right:calc(50% - 700px);width:1167px;-webkit-mask:linear-gradient(90deg,#0000,#000 22%,#000 93%,#0000);mask:linear-gradient(90deg,#0000,#000 22%,#000 93%,#0000)}}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.datos{grid-template-columns:1fr 1fr}}
+@media(min-width:761px) and (max-width:1100px){#inicio{background:linear-gradient(95deg,#c9f3f6,#fff 45%,#ffe3df)}#inicio:before{display:none}#inicio>.tv{position:static;height:auto;aspect-ratio:1.9}#inicio .in{min-height:0;padding-block:36px 48px}}
+@media(max-width:760px){
+nav .in{gap:18px}nav a.o{display:none}.mus span{display:none}.mus{position:fixed;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;justify-content:center;padding:0;box-shadow:0 8px 22px #101a3c40}
+#inicio>.tv{position:static;height:auto;aspect-ratio:1.12;object-position:97% center}
+#inicio .in{min-height:0;padding-block:24px 44px}#inicio:before{background:linear-gradient(180deg,#fff0 260px,#ffffffeb 380px)}
+#sobre .in,.caja,.taller,.ancho,.puestos,.edi dl,.tres,.ias{grid-template-columns:minmax(0,1fr)}
+.minis{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:-16px;padding:0 16px 30px;scroll-padding-left:16px}.grid figure{flex:0 0 62%;scroll-snap-align:start}#inicio{background:linear-gradient(95deg,#8fe5ea,#fdc4ba 60%,#fea5d6)}.datos{grid-template-columns:1fr}.ancho{margin-top:20px}
+.nums .in{gap:14px}.nums span{font-size:14px;line-height:1.35;display:block}.nums b{font-size:clamp(24px,7.2vw,34px)!important}
+h3{font-size:16px}
+.flu{border-radius:18px;overflow:hidden;background:linear-gradient(90deg,#ffd3ce,#fdf5cf 42%,#c4f7fd 70%,#bfe0ff)}.flujo{border-radius:0;box-shadow:none}.frase{display:grid;min-height:104px;align-items:center;padding:12px 16px}.frase b{position:relative;grid-area:1/1;inset:auto!important;max-width:none;background:none;box-shadow:none;padding:4px 0 12px;font-size:23px}.frase b:after{left:0;right:0}.caja{padding:26px 20px;margin-top:44px}.caja img{width:210px;margin:auto}.clip{padding:0 5px;font-size:14px}.barra{height:104px}.esc{perspective:900px}.barra{padding:16px 20px 6px}.barra span{line-height:1.35}.taller{padding:16px}.fig{max-width:360px}}
+.nums .in>div{position:relative;perspective:700px}
+.nums b{position:relative;width:max-content;max-width:100%;color:var(--c)!important;font-variant-numeric:tabular-nums;font-size:clamp(26px,5vw,60px)!important}
+.nums b i{display:block;font-style:normal;transform-origin:0 100%;background:linear-gradient(100deg,var(--c) 0 38%,color-mix(in srgb,var(--d) 45%,#fff) 47% 50%,var(--d) 60% 100%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.nums .va b i{animation:nuE 1.5s cubic-bezier(.16,1,.3,1) both,nuL 5s 1.5s ease-in-out infinite}
+.nums .va:nth-child(2) b i{animation-delay:.15s,2.1s}.nums .va:nth-child(3) b i{animation-delay:.3s,2.7s}
+@keyframes nuE{0%{opacity:0;transform:translateY(40px) rotateX(-80deg) scale(.7);filter:blur(12px)}55%{filter:blur(0)}100%{opacity:1;transform:none;filter:none}}
+@keyframes nuL{0%{background-position:100% 0}45%,100%{background-position:0 0}}
+.nums u{display:block;position:relative;height:5px;margin:10px 0 12px;border-radius:9px;background:linear-gradient(90deg,var(--c),var(--d));transform:scaleX(0);transform-origin:0 50%;text-decoration:none}
+.nums .va u{transform:none;transition:transform 1.5s .15s cubic-bezier(.16,1,.3,1)}
+.nums u:after{content:"";position:absolute;right:-5px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--d),0 0 18px 5px var(--d);animation:nuP 2.2s ease-in-out infinite}
+@keyframes nuP{50%{box-shadow:0 0 0 3px var(--d),0 0 28px 10px var(--d)}}
+.nums em{position:absolute;left:50%;top:50%;width:11px;height:11px;margin:-6px;background:var(--k);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);pointer-events:none;animation:nuC .95s cubic-bezier(.1,.7,.3,1) both}
+@keyframes nuC{0%{transform:scale(0)}35%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(220deg) scale(1.5)}}
+@media(max-width:360px){nav .in{gap:12px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.nums u{transform:none!important}.frase.fija{display:block;padding:16px 0}.frase.fija b{position:static;display:inline;visibility:visible;background:none;box-shadow:none;padding:0}.frase.fija b:after{display:none}.nums b i{background-position:0 0}}
+</style></head><body>
+<nav><div class="in"><b>Matías Ehcosor</b><a href="#clientes">Clientes</a><a href="#propios">Propios</a><a class="o" href="#miniaturas">Miniaturas</a><a class="o" href="#oficio">Trayectoria</a><a href="#contacto">Contacto</a><button class="mus" id="mus" type="button" aria-pressed="false" aria-label="Música de fondo"><i></i><i></i><i></i><i></i><span>Música</span></button></div></nav><audio id="lofi" src="v/lofi.mp3" loop preload="none"></audio>
+<section id="inicio"><video class="tv" id="tv" muted loop playsinline preload="auto" poster="img/tapa.webp" src="v/tapa.mp4" aria-label="Pantallas de vidrio donde un video pasa por código, IA, animación y edición"></video><div class="in">
+<h1><span>Matías</span> Ehcosor</h1><p class="rol">Editor de video y creador audiovisual con inteligencia artificial</p><p class="tec">Montaje, motion graphics, color y sonido. Flujos de IA generativa para YouTube, redes y publicidad.</p>
+<div class="row"><a class="btn" href="#clientes">Ver trabajos</a><a class="btn b" href="#contacto">Contacto</a></div></div></section>
+<div class="nums" id="nums"><div class="in"><div style="--c:#234fe0;--d:#19b8ea"><b data-n="1.5" data-de="0"><i>1,5 M</i></b><u></u><span>suscriptores en Héroes de Fantasía, en menos de un año</span></div><div style="--c:#d92e4c;--d:#ff9d2e"><b data-n="2021" data-de="1990"><i>2021</i></b><u></u><span>año en que empecé a editar para clientes</span></div><div style="--c:#7a35d8;--d:#f04fb0"><b data-n="100" data-de="0"><i>100 %</i></b><u></u><span>del proceso: guion, imagen, voz, edición y publicación</span></div></div></div>
+<section id="presenta"><div class="in"><div class="flu"><video class="flujo" id="an" muted loop playsinline preload="metadata" poster="img/anime.webp" src="v/anime.mp4" width="1600" height="900" aria-label="Matías en versión anime editando frente a dos pantallas y tomando un vaso de agua, con sus dos placas de YouTube en la pared"></video><p class="frase" id="frase"><b><span>La</span> <span>edición</span> <span>ya</span> <span>no</span><br><span>es</span> <span>solo</span> <span class=u>editar:</span></b> <b><span>es</span> <span>crear</span> <span>una</span><br><span class=u>pieza</span> <span class=u>única</span></b> <b><span>con</span> <span>todas</span> <span>las</span><br><span class=u>herramientas</span></b> <b><span>que</span> <span>salen</span> <span>a</span> <span class=u>diario</span><br><span>en</span> <span>el</span> <span>mercado.</span></b></p></div></div></section>
+<section id="sobre"><div class="in"><div class="foto"><img src="img/matias.webp" width="1000" height="1080" alt="Retrato de Matías Ehcosor"></div><div><h2>Sobre mí</h2>
+<ul class="rubros"><li>Estratega de contenido</li><li>Especialista en YouTube</li><li>Edición y posproducción</li><li>IA generativa</li><li>Automatización</li></ul>
+<p>Trabajo la pieza completa: investigación de tendencias, guion, storyboard, generación de imagen y video, voz, montaje, color, sonido y publicación. Combino material filmado con contenido generado con IA.</p>
+<p>En YouTube defino la estrategia de cada canal y optimizo título, miniatura y SEO según CTR y retención de audiencia. Así llevé Héroes de Fantasía a más de 1,5 millones de suscriptores en menos de un año.</p>
+<p>También desarrollé Creator Faceless, un software propio que lleva un guion hasta el video terminado: divide el texto en escenas, genera las voces, busca o crea las imágenes, suma motion graphics y subtítulos, y sincroniza todo. Puedo ajustar cada escena antes de exportar y dejar la publicación programada en YouTube.</p>
+<p>Antes trabajé más de nueve años en Movistar, atendiendo a clientes particulares y corporativos. Resolvía consultas, asesoraba en la venta de teléfonos y servicios celulares, y daba capacitaciones sobre tecnología y equipos nuevos.</p></div></div></section>
+<section id="clientes"><div class="in"><h2>Trabajos para clientes</h2><p class="lead">Publicidad, contenido UGC y clips para redes. Tocá cualquier video para verlo con sonido.</p><div class="grid" id="g1"></div><div class="ancho" id="a1"></div></div></section>
+<section id="propios"><div class="in"><h2>Producciones propias</h2><p class="lead">Animación en 2D, 3D y pixel art, cada pieza con su estilo visual.</p><div class="grid" id="g2"></div><div class="ancho" id="a2"></div></div></section>
+<section id="ia"><div class="in"><h2>Un flujo propio con IA</h2><div class="tres">
+<div><h3>Creator Faceless</h3><p>Software que desarrollé con Claude Code. Cubre guion, storyboard, imágenes, voces, animación, subtítulos y exportación.</p></div>
+<div><h3>Flujos por nodos</h3><p>Conecto distintas IA en Magnific Spaces para mantener personajes y estilo, y sacar varias versiones de una misma pieza.</p></div>
+<div><h3>Material real más IA</h3><p>Integro lo filmado con clips, voces e imágenes generadas, y cierro color, sonido y ritmo en la edición.</p></div></div><div class="caja"><div><h3 class="sub">Herramientas de IA que uso</h3><p class="lead">Elijo la herramienta según la pieza y las conecto en un mismo flujo, del guion a la exportación.</p></div><img src="img/caja.webp" width="900" height="900" alt="Caja de herramientas digital con clip, varita, micrófono, imagen y engranaje"></div><div class="ias" id="ias"></div></div></section>
+<section id="miniaturas"><div class="in"><h2>Miniaturas</h2><p class="lead">Diseñadas para <a href="https://www.youtube.com/@PaseRestring1do">Pase Restringido</a>, mi canal de aviación hecho con IA.</p><div class="minis" id="mi"></div></div></section>
+<section id="oficio"><div class="in"><h2>Trayectoria</h2>
+<div class="esc" id="esc"><div class="linea" id="linea"><div class="barra"><button type="button" id="play">Pausar</button><span id="ahora"></span></div><div class="pistas" id="pistas"><div class="regla"><span style="left:0">2012</span><span style="left:22%">2021</span><span style="left:45%">2024</span><span style="left:75%">2026</span><span>Hoy</span></div>
+<div class="via"><button type="button" class="clip" data-c="cf" style="left:75%;right:0;--k:#ffd84a">Creator Faceless</button></div>
+<div class="via"><button type="button" class="clip" data-c="ia" style="left:45%;right:0;--k:#8be8ff">YouTube con IA</button></div>
+<div class="via"><button type="button" class="clip" data-c="ed" style="left:22%;right:0;--k:#ff9fb0">Edición freelance</button></div>
+<div class="via"><button type="button" class="clip" data-c="mo" style="left:0;right:78.6%;--k:#a8f0bd">Movistar</button></div><i class="cab" id="cab"></i><canvas class="chis" id="chis" aria-hidden="true"></canvas></div></div></div>
+<div class="puestos">
+<article id="t-ia" style="--c:#0a93b8"><span>Nov 2024 – actualidad</span><h3>Creador audiovisual con IA y estratega de YouTube</h3><ul><li>Héroes de Fantasía: más de 1,5 millones de suscriptores en menos de un año</li><li>Más de 50 videos largos y más de 100 Shorts por mes</li><li>Análisis de tendencias, SEO, CTR y retención para decidir temas y formatos</li><li>Guion, storyboard, prompts, generación de imagen y video, voces y edición</li><li>Consistencia de personajes y estilo con flujos por nodos en Magnific Spaces</li><li>Pase Restringido: canal de aviación hecho con IA, con sus miniaturas</li></ul></article>
+<article id="t-cf" style="--c:#c28a00"><span>2026 – actualidad</span><h3>Desarrollo de Creator Faceless</h3><ul><li>Software propio que lleva un guion a video terminado, editable escena por escena</li><li>Estudio web con guion, voces, imágenes, motion graphics, vista previa y render</li><li>Conectado a Claude, Magnific, ElevenLabs, Gemini TTS y Whisper por API y MCP</li><li>Biblioteca de plantillas documentales: mapas, periódicos, datos, VHS, pantalla dividida</li><li>Formatos en 2D, 2.5D y 3D, cada uno con su motor y sus reglas</li><li>Investigación de nichos y publicación programada en varios canales de YouTube</li><li>Desarrollado con Claude Code, React, TypeScript, Python, Remotion, Three.js y FFmpeg</li></ul></article>
+<article id="t-ed" style="--c:#d92f55"><span>Ago 2021 – actualidad</span><h3>Editor de video freelance</h3><ul><li>Montaje en Premiere Pro, After Effects y CapCut</li><li>Publicidad y contenido UGC, con subtítulos e imágenes de apoyo</li><li>Clips verticales a partir de transmisiones</li><li>Animación 2D y motion graphics</li><li>Corrección de color, edición de sonido y mezcla</li><li>Miniaturas y versiones para cada red</li></ul></article>
+<article id="t-mo" style="--c:#1c8a48"><span>Mar 2012 – abr 2021</span><h3>Representante técnico y comercial, Movistar</h3><ul><li>Atención y ventas a clientes particulares y corporativos</li><li>Servicio técnico y asesoramiento</li><li>Capacitaciones sobre tecnología y nuevos equipos</li></ul></article></div>
+<div class="estu"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 9 3 19l21 10 21-10z" fill="#2447e8"/><path d="M11 25.500v9c4 5 22 5 26 0v-9L24 32z" fill="#7a35d8"/><path d="M42 20.500V33" stroke="#ff5f72" stroke-width="3" stroke-linecap="round"/><circle cx="42" cy="36" r="3" fill="#ff5f72"/></svg><div><span>Estudios</span><h3>Producción de Medios Audiovisuales</h3><p>Universidad Nacional de José C. Paz (UNPAZ). Cursé hasta el último año.</p></div></div>
+<div class="edi"><h2>Herramientas de edición</h2><div class="taller"><div class="fig" id="fig"></div><ul class="progs" id="progs"></ul></div><dl><div><dt>Contenido híbrido</dt><dd>Material real filmado, integrado con imágenes, clips y voces generados con IA</dd></div><div><dt>Terminación</dt><dd>Color, sonido, transiciones, efectos y miniaturas</dd></div><div><dt>Versiones para cada red</dt><dd>Instagram, TikTok, YouTube, X y Facebook</dd></div><div><dt>Motor de Creator Faceless</dt><dd>React, TypeScript, Remotion, Three.js, Python y FFmpeg</dd></div></dl></div></div></section>
+<section id="contacto"><div class="in"><h2>Hablemos de tu proyecto</h2><p>Disponible para sumarme a un equipo o para trabajos puntuales, de forma remota o presencial en Buenos Aires.</p>
+<div class="row"><a class="btn wa" href="https://wa.me/5491132144343"><img src="l/whatsapp.svg" alt="">Escribirme por WhatsApp</a></div>
+<div class="datos"><div><span>WhatsApp</span><a class="ico" href="https://wa.me/5491132144343"><i style="background:#0b7a43"><img src="l/whatsapp.svg" alt=""></i>11 3214-4343</a></div><div><span>Mail</span><a href="mailto:matuza87@gmail.com">matuza87@gmail.com</a></div><div><span>LinkedIn</span><a href="https://www.linkedin.com/in/matias-ezequiel-ehcosor-041199154/">Matías Ehcosor</a></div><div><span>Uno de mis canales faceless (sin rostro)</span><a class="ico" href="https://www.youtube.com/@PaseRestring1do"><i style="background:#fff"><img src="l/youtube.svg" alt=""></i>Pase Restringido</a></div></div></div></section>
+<script>{
+const $=i=>document.getElementById(i);
+const vid=v=>`<div class="pan"><video id="v-${v}" playsinline preload="none" src="v/${v}.mp4"></video><img class="cov" src="img/p-${v}.jpg" alt="" decoding="sync"><button type="button" class="pb" aria-label="Reproducir video"><i></i></button></div>`;
+const scr=v=>`<div class="scr"><div class="sta" aria-hidden="true"><span>9:41</span><svg viewBox="0 0 66 14" fill="#fff"><rect y="9" width="3" height="5" rx="1"/><rect x="4.7" y="6.5" width="3" height="7.5" rx="1"/><rect x="9.4" y="3.5" width="3" height="10.5" rx="1"/><rect x="14.1" width="3" height="14" rx="1"/><path d="M22 4.7a12 12 0 0 1 16 0M25 8.2a7.6 7.6 0 0 1 10 0" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M30 13.8l-2.6-2.9a4 4 0 0 1 5.2 0z"/><rect x="43.5" y=".7" width="19" height="12.6" rx="3.6" fill="none" stroke="#ffffff80" stroke-width="1.2"/><rect x="45.4" y="2.6" width="15.2" height="8.8" rx="2"/><rect x="63.6" y="4.6" width="1.8" height="4.8" rx=".9" fill="#ffffff80"/></svg></div>${vid(v)}<div class="casa" aria-hidden="true"></div></div>`;
+const tel=([v,t,d])=>`<figure><div class="tel">${scr(v)}</div><figcaption><h3>${t}</h3><p>${d}</p></figcaption></figure>`;
+const ancho=([v,t,d])=>`<div class="ipw"><div class="ipad">${scr(v)}</div></div><div><h3>${t}</h3><p class="lead">${d}</p></div>`;
+$('g1').innerHTML=[['capcut','CapCut Web','Publicidad para creador de contenido en CapCut Web'],['serum-1','Venta de sérum capilar','Modelo UGC, con subtítulos e imágenes de apoyo'],['serum-2','Venta de producto','Modelo UGC para Hair Biolabs, con la creadora recortada sobre el video'],['poker-animado','Regla de póker','Animación 2D con personajes y cartas'],['poker-clip','Clip de póker','Resumen vertical de una transmisión']].map(tel).join('');
+$('a1').innerHTML=ancho(['vital-prime','Vital Prime','Promoción UGC en formato horizontal, con subtítulos destacados y planos del producto.']);
+$('g2').innerHTML=[['casa-flotante','Construcciones en 3D','Cómo se hace una casa flotante, con preguntas al espectador'],['jinetes','Los 4 jinetes y la IA','Relato animado en 2D, con personajes ilustrados'],['zombis','Defensa contra zombis','Simulación en 3D'],['tendon','Influencer fitness','Estilo anime, con motion graphics y datos en pantalla'],['perros','Tres perros que esperaron','Collage animado con fotos y mapas']].map(tel).join('');
+$('a2').innerHTML=ancho(['crash','Crash Bandicoot','La historia del personaje contada en pixel art, dentro de un televisor de los noventa.']);
+$('mi').innerHTML=[['01','Sonó y siguieron'],['02','30 minutos a ciegas'],['12','Cae un rayo, no pasa nada'],['13','Ya se estrelló'],['23','Bajo tus pies'],['04','Cara a cara']].map(([f,t])=>`<img src="img/m-${f}.jpg" alt="Miniatura: ${t}" loading="lazy">`).join('');
+const M=['Magnific','magnific.png','ex Freepik'],H=['Higgsfield','higgsfield.png'],CC=['Claude Code','claudecode.svg'],GPT=['ChatGPT','openai.svg'];
+const ruedas=[['Imagen','linear-gradient(135deg,#ff8fa0,#ffc27a)',[M,H,['Midjourney','midjourney.svg'],['Nano Banana','nanobanana.svg','Pro, 2, 2 Lite, 2.1 y 3'],GPT,['Stable Diffusion','stability.svg'],CC]],
+['Video','linear-gradient(135deg,#46c8fb,#7ff0d2)',[M,H,['Kling','kling.svg'],['Veo','deepmind.svg'],['Runway','runway.svg'],CC]],
+['Voz, clonación y sonido','linear-gradient(135deg,#ffd84a,#ff9fb0)',[['ElevenLabs','elevenlabs.svg'],['Chatterbox','resemble.png'],['Kokoro',''],['Gemini TTS','gemini.svg'],['Edge TTS','microsoft.svg'],['Adobe Enhance','adobe.svg'],['Suno','suno.svg'],['Whisper','openai.svg'],M]],
+['Guion y automatización','linear-gradient(135deg,#a98bff,#7fd0ff)',[CC,GPT,['Gemini','gemini.svg']]]];
+const que={'Imagen':'','Video':'','Voz, clonación y sonido':'Locución, clonación de voz, música, efectos y subtítulos.','Guion y automatización':'Guiones, prompts y conexión de las herramientas por MCP.'};
+const logo=([n,f])=>f?`<img src="l/${f}" alt="">`:`<b>${n[0]}</b>`;
+$('ias').innerHTML=ruedas.map(([t,f,h],r)=>`<div class="rueda" data-r="${r}"><div class="disco" style="--f:${f}"><div class="orb" style="--g:0deg">${h.map((x,k)=>`<button type="button" style="--p:${360/h.length*k}deg" aria-label="${x[0]}" data-k="${k}">${logo(x)}</button>`).join('')}</div><div class="eje"></div></div><h3>${t}</h3><p>${h.map(x=>x[0]+(x[2]?` (${x[2]})`:'')).join(', ')}.${que[t]?' '+que[t]:''}</p></div>`).join('');
+const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('.rueda').forEach(el=>{const h=ruedas[el.dataset.r][2],orb=el.querySelector('.orb'),eje=el.querySelector('.eje'),bs=[...orb.children];let pos=0,visto=false,enc=false,fijo=0,ult=0;
+const ir=p=>{pos=p;const k=((p%h.length)+h.length)%h.length;orb.style.setProperty('--g',-360/h.length*p+'deg');bs.forEach((b,i)=>b.setAttribute('aria-pressed',i===k));eje.innerHTML=logo(h[k])+`<strong>${h[k][0]}</strong>${h[k][2]?`<small>${h[k][2]}</small>`:''}`;eje.classList.remove('va2');void eje.offsetWidth;eje.classList.add('va2');ult=Date.now()};
+ir(0);const n=h.length,d=el.querySelector('.disco');
+d.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')enc=true});d.addEventListener('pointerleave',()=>enc=false);
+orb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;let q=(+b.dataset.k-pos)%n;if(q>n/2)q-=n;if(q<-n/2)q+=n;ir(pos+q);fijo=Date.now()+4000});
+new IntersectionObserver(x=>visto=x[0].isIntersecting,{threshold:.35}).observe(el);
+if(!quieto)setInterval(()=>{const a=Date.now();if(visto&&!document.hidden&&a>fijo&&a-ult>(enc?1100:2600))ir(pos+1)},200)});
+const cols=['#ff3f5e','#7a35d8','#2447e8','#e07a00'];
+const ver=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('va',e.isIntersecting)),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('h2').forEach(h=>{const t=h.textContent;let n=0;h.setAttribute('aria-label',t);
+h.innerHTML=t.split(' ').map(w=>`<span class="p" aria-hidden="true">${[...w].map(c=>`<span class="l" style="--n:${n};--c:${cols[n++%4]}">${c}</span>`).join('')}</span>`).join(' ');
+h.insertAdjacentHTML('afterend','<div class="pista" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><b></b></div>');ver.observe(h)});
+const PR=[['Premiere Pro','Pr','#00005b','#9999ff','Montaje, corrección de color y sonido'],['After Effects','Ae','#00005b','#cf96fd','Motion graphics, animación y composición'],['CapCut','<img src="l/capcut.svg" alt="" style="padding:18%">','#fff','#19c8d8','Videos verticales, subtítulos y clips para redes'],['Photoshop','Ps','#001e36','#31a8ff','Miniaturas, retoque y recortes'],['Canva','<img src="l/canva.png" alt="">','#7d2ae8','#8b3dff','Piezas gráficas para redes']];
+{const N=PR.length,pt=(k,R)=>{const a=(k/N*2-.5)*Math.PI;return[50+R*Math.cos(a),52+R*Math.sin(a)]},P1=PR.map((_,k)=>pt(k,29).map(n=>n.toFixed(2)).join()).join(' '),P2=PR.map((_,k)=>pt(k,34).map(n=>n.toFixed(2)).join()).join(' ');
+const tec=(p,c,x='')=>`style="background:${p[2]};color:${p[3]};--g:${p[3]};${x}"`;
+$('fig').innerHTML=`<svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#19b8f0"/><stop offset=".5" stop-color="#7a35d8"/><stop offset="1" stop-color="#ff5f72"/></linearGradient></defs><polygon points="${P2}" fill="none" stroke="#2447e833" stroke-width=".4" stroke-dasharray="1 1.4"/><polygon points="${P1}" fill="#ffffffc7" stroke="url(#gl)" stroke-width="2.4" stroke-linejoin="round"/><polygon class="cola" points="${P1}" stroke="#38d6ff" stroke-opacity=".45" stroke-width="5" pathLength="100" stroke-dasharray="13 87"/><polygon class="cola" points="${P1}" stroke="#fff" stroke-width="1.5" pathLength="100" stroke-dasharray="13 87"/>${PR.map((_,k)=>{const a=pt(k,29),b=pt(k,42);return`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#2447e8" stroke-width=".7"/>`}).join('')}</svg>${PR.map((p,k)=>{const a=pt(k,44);return`<button type="button" class="prog nodo" data-k="${k}" aria-label="${p[0]}" ${tec(p,0,`left:${a[0]}%;top:${a[1]}%`)}>${p[1]}</button>`}).join('')}<div class="yo" id="yo"><img src="img/cara.webp" alt=""></div><div class="cen" id="cen"></div>`;
+$('progs').innerHTML=PR.map((p,k)=>`<li data-k="${k}"><span class="prog" ${tec(p)} aria-hidden="true">${p[1]}</span><div><h3>${p[0]}</h3><p>${p[4]}</p></div></li>`).join('');
+const yo=$('yo'),ns=[...document.querySelectorAll('.nodo')],ls=[...$('progs').children],colas=[...document.querySelectorAll('.cola')],V=PR.map((_,k)=>pt(k,29));let p=0,act=-1,visto=false,meta=null,ta=0;
+const pone=()=>{const i=Math.floor(p)%N,f=p-Math.floor(p),a=V[i],b=V[(i+1)%N],x=a[0]+(b[0]-a[0])*f,y=a[1]+(b[1]-a[1])*f;
+yo.style.transform=`translate3d(${(x/13*100-50).toFixed(2)}%,${(y/13*100-50).toFixed(2)}%,0)`;colas.forEach(c=>c.style.strokeDashoffset=(13-p/N*100).toFixed(2));
+const k=Math.round(p)%N;if(k!==act){act=k;ns.forEach((b,i)=>b.setAttribute('aria-pressed',i===k));ls.forEach((b,i)=>b.classList.toggle('on',i===k));$('cen').textContent=PR[k][0]}};
+const gira=t=>{const d=Math.min(50,t-ta);ta=t;if(visto){const v=meta===null?.00055:.004,falta=meta===null?9:(meta-p+N)%N;if(meta!==null&&falta<=v*d){p=meta;meta=null}else p=(p+v*d)%N;pone()}requestAnimationFrame(gira)};
+pone();
+$('fig').parentElement.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;if(quieto){p=+b.dataset.k;pone()}else meta=+b.dataset.k});
+new IntersectionObserver(q=>visto=q[0].isIntersecting).observe($('fig'));
+if(!quieto)requestAnimationFrame(gira)}
+const fr=[...$('frase').children],an=$('an');an.muted=true;fr.forEach(b=>[...b.querySelectorAll('span')].forEach((e,i)=>e.style.setProperty('--n',i)));let par=-1;const parte=()=>{const k=Math.min(3,Math.floor(an.currentTime/(an.duration||12.2)*4+.001));if(k!=par){par=k;fr.forEach((b,i)=>b.classList.toggle('on',i==k))}if(!an.paused)requestAnimationFrame(parte)};
+if(quieto)$('frase').classList.add('fija');else{an.onplay=parte;new IntersectionObserver(q=>q[0].isIntersecting?an.play().catch(()=>{}):an.pause(),{threshold:.25}).observe(an)}parte();
+const verP=new Set(),obP=new IntersectionObserver(q=>q.forEach(e=>e.isIntersecting?verP.add(e.target):verP.delete(e.target)));document.querySelectorAll('.pista').forEach(e=>obP.observe(e));
+const brilla=()=>{verP.forEach(e=>{const c=e.lastElementChild.getBoundingClientRect(),m=c.left+c.width/2;[...e.children].slice(0,4).forEach(i=>{const z=i.getBoundingClientRect();i.classList.toggle('luz',m>=z.left-2&&m<=z.right+2)})});requestAnimationFrame(brilla)};if(!quieto)requestAnimationFrame(brilla);
+const pis=$('pistas'),cab=$('cab'),clips=[...document.querySelectorAll('.clip')],nom={cf:'Creator Faceless',ia:'YouTube con IA',ed:'Edición freelance',mo:'Movistar'};let x=0,anda=!quieto,seve=false,arr=false,tp=0,prev=new Set();const cv=$('chis'),cx=cv.getContext('2d'),ch=[];let mx=0,my=0,sx=0,sy=0;
+const estalla=(px,py,n,c)=>{if(!quieto)for(let i=0;i<n;i++){const a=Math.random()*6.283,v=.5+Math.random()*3.4;ch.push({x:px,y:py,a:Math.cos(a)*v,b:Math.sin(a)*v-.8,l:1,r:1+Math.random()*2.6,c,e:Math.random()<.3})}};
+const lim=clips.map(c=>[c,parseFloat(c.style.left),100-parseFloat(c.style.right)]);
+const anio=p=>p<21.4?2012.2+p/21.4*9.1:p<45?2021.6+(p-22)/23*3.2:p<75?2024.9+(p-45)/30*1.1:2026.5;
+const pinta=()=>{cab.style.left=x+'%';const on=lim.filter(([,a,b])=>x>=a&&x<=b).map(([c])=>c);on.forEach(c=>{if(!prev.has(c)&&seve)estalla(30+x/100*pis.offsetWidth,50+c.parentElement.offsetTop+25,46,c.style.getPropertyValue('--k'))});prev=new Set(on);clips.forEach(c=>{const o=on.includes(c);c.classList.toggle('on',o);$('t-'+c.dataset.c).classList.toggle('on',o)});const t=Math.floor(anio(x))+' · '+on.map(c=>nom[c.dataset.c]).join(' + ');if($('ahora').textContent!==t)$('ahora').textContent=t};
+const boton=()=>$('play').textContent=anda?'Pausar':'Reproducir';
+$('play').onclick=()=>{anda=!anda;boton()};
+const mover=e=>{const q=pis.getBoundingClientRect();x=Math.max(0,Math.min(100,(e.clientX-q.left)/q.width*100));pinta()};
+pis.addEventListener('pointerdown',e=>{arr=true;anda=false;boton();mover(e)});addEventListener('pointermove',e=>{if(arr)mover(e)});['pointerup','pointercancel'].forEach(n=>addEventListener(n,()=>arr=false));
+clips.forEach(c=>c.addEventListener('click',e=>{if(e.detail===0){anda=false;boton();x=parseFloat(c.style.left)+1;pinta()}}));
+new IntersectionObserver(q=>seve=q[0].isIntersecting).observe(pis);
+$('esc').addEventListener('pointermove',e=>{const q=$('esc').getBoundingClientRect();mx=(e.clientX-q.left)/q.width-.5;my=(e.clientY-q.top)/q.height-.5});$('esc').addEventListener('pointerleave',()=>mx=my=0);
+const tam=()=>{const f=Math.min(2,devicePixelRatio||1);cv.width=cv.offsetWidth*f;cv.height=cv.offsetHeight*f;cx.setTransform(f,0,0,f,0,0)};tam();new ResizeObserver(tam).observe(pis);
+const efecto=(t,d)=>{const k=innerWidth<761?.45:1,f=d/16;sx+=(mx-sx)*.07*f;sy+=(my-sy)*.07*f;$('linea').style.setProperty('--ry',((Math.sin(t/2600)*6+sx*14)*k).toFixed(2)+'deg');$('linea').style.setProperty('--rx',((9+Math.sin(t/3400)*3-sy*10)*k).toFixed(2)+'deg');
+if(Math.random()<.5*f&&ch.length<260)estalla(30+x/100*pis.offsetWidth,50+Math.random()*pis.offsetHeight,1,['#fff','#7fe6ff','#ff9fd0','#c9b3ff'][Math.random()*4|0]);
+cx.clearRect(0,0,cv.offsetWidth,cv.offsetHeight);cx.globalCompositeOperation='lighter';for(let i=ch.length;i--;){const p=ch[i];p.x+=p.a*f;p.y+=p.b*f;p.b+=.045*f;p.a*=.985;p.l-=.017*f;if(p.l<=0){ch.splice(i,1);continue}cx.globalAlpha=p.l;cx.fillStyle=p.c;cx.shadowColor=p.c;cx.shadowBlur=10;cx.beginPath();if(p.e){const R=p.r*4.2*p.l,s=R*.16;cx.moveTo(p.x,p.y-R);cx.lineTo(p.x+s,p.y-s);cx.lineTo(p.x+R,p.y);cx.lineTo(p.x+s,p.y+s);cx.lineTo(p.x,p.y+R);cx.lineTo(p.x-s,p.y+s);cx.lineTo(p.x-R,p.y);cx.lineTo(p.x-s,p.y-s)}else cx.arc(p.x,p.y,p.r,0,6.283);cx.fill()}cx.globalAlpha=1};
+const paso=t=>{const d=Math.min(60,t-tp);tp=t;if(seve&&!quieto)efecto(t,d);if(anda&&seve){x+=d/160;if(x>100)x=0;pinta()}requestAnimationFrame(paso)};if(quieto)x=80;boton();pinta();requestAnimationFrame(paso);
+document.querySelectorAll('.pan').forEach(d=>{const v=d.firstElementChild;d.lastElementChild.onclick=()=>{d.classList.add('on');v.controls=true;v.play().catch(()=>{});v.focus()};v.onended=()=>{if(document.fullscreenElement)return;d.classList.remove('on');v.controls=false;v.load()}});
+const numT=(b,v)=>b.firstChild.textContent=b.dataset.n=='1.5'?v.toFixed(1).replace('.',',')+' M':Math.round(v)+(b.dataset.n=='100'?' %':'');
+const obN=new IntersectionObserver(q=>q.forEach(e=>{const d=e.target,b=d.querySelector('b'),a=+b.dataset.de,z=+b.dataset.n;d.classList.toggle('va',e.isIntersecting);cancelAnimationFrame(b._r);if(quieto||!e.isIntersecting)return numT(b,z);
+const t0=performance.now()+[...d.parentNode.children].indexOf(d)*150;(function f(t){const p=Math.min(1,Math.max(0,(t-t0)/1500));numT(b,a+(z-a)*(1-(1-p)**4));if(p<1)return b._r=requestAnimationFrame(f);
+for(let i=0;i<14;i++){const s=document.createElement('em'),g=i/14*6.28+Math.random()*.4,r=50+Math.random()*60;s.style.cssText=`--x:${Math.cos(g)*r*1.5}px;--y:${Math.sin(g)*r*.7}px;--k:${['#19b8ea','#ff9d2e','#f04fb0','#7a35d8'][i%4]}`;s.onanimationend=()=>s.remove();b.append(s)}})(performance.now())}),{threshold:.6});
+document.querySelectorAll('#nums .in>div').forEach(d=>obN.observe(d));
+const tv=$('tv');tv.muted=true;if(!quieto)new IntersectionObserver(q=>q[0].isIntersecting?tv.play().catch(()=>{}):tv.pause()).observe(tv);
+document.addEventListener('play',e=>{if(e.target.closest('.pan'))document.querySelectorAll('.pan video').forEach(v=>v!==e.target&&v.pause())},true);
+const lofi=$('lofi'),mus=$('mus');let quiere=false;const suena=()=>[...document.querySelectorAll('.pan video')].some(v=>!v.paused&&!v.ended),
+musica=()=>{if(quiere&&!suena()&&!document.hidden)lofi.play().catch(()=>{quiere=false;mus.setAttribute('aria-pressed',false)});else lofi.pause()};
+mus.onclick=()=>{quiere=!quiere;mus.setAttribute('aria-pressed',quiere);musica()};
+['play','pause','ended'].forEach(t=>document.addEventListener(t,e=>{if(e.target.closest&&e.target.closest('.pan'))musica()},true));document.addEventListener('visibilitychange',musica);
+}</script></body></html>
